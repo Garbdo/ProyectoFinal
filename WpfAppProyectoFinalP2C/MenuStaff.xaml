@@ -1,0 +1,146 @@
+﻿<Window x:Class="WpfAppProyectoFinalP2C.MenuStaff"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfAppProyectoFinalP2C"
+        mc:Ignorable="d"
+        Title="MenuStaff" Height="550" Width="930"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1.2*"/>
+            <ColumnDefinition Width="2*"/>
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.ColumnSpan="2">
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                    <GradientStop Color="#004B87" Offset="0.0"/>
+                    <GradientStop Color="#002244" Offset="1.0"/>
+                </LinearGradientBrush>
+            </Border.Background>
+        </Border>
+
+        <Border Grid.Column="0" Margin="20" Background="#002244" CornerRadius="10" Padding="20">
+            <Border.Effect>
+                <DropShadowEffect BlurRadius="10" Opacity="0.3"/>
+            </Border.Effect>
+
+            <StackPanel Background="#004B87">
+                <TextBlock Text="NUEVA COMPETENCIA" 
+                           Foreground="WhiteSmoke" FontWeight="Bold" FontSize="16" 
+                           HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+                <Label Content="Nombre del Evento:"/>
+                <TextBox x:Name="txtNombreEvento" Height="25" Margin="0,0,0,10"/>
+
+                <Label Content="Fecha (dd/mm/aaaa):"/>
+                
+                <DatePicker x:Name="dpFechaEvento" Height="42" Margin="0,0,0,10"/>
+
+                <Label Content="Tipo:"/>
+                <ComboBox x:Name="cbTipoEvento" Height="25" Margin="0,0,0,10">
+                    <ComboBoxItem Content="Institucional"/>
+                    <ComboBoxItem Content="Nacional"/>
+                    <ComboBoxItem Content="Internacional"/>
+                </ComboBox>
+
+                <Label Content="Estado Inicial:"/>
+                <ComboBox x:Name="cmbEstadoEvento" 
+                           Background="#002244"
+                           Height="25" 
+                           Margin="0,0,0,20" FontWeight="Bold">
+                    <ComboBoxItem Content="Abierto"/>
+                    <ComboBoxItem Content="Cerrado"/>
+                </ComboBox>
+
+                <Button x:Name="btnGuardarCompetencia" 
+                        Content="PUBLICAR EVENTO" 
+                        Height="40" Background="#FFB81C" Foreground="#002244" FontWeight="Bold"
+                        Click="btnGuardarCompetencia_Click">
+                    <Button.Resources>
+                        <Style TargetType="Border">
+                            <Setter Property="CornerRadius" Value="20"/>
+                        </Style>
+                    </Button.Resources>
+                </Button>
+            </StackPanel>
+        </Border>
+
+        <Grid Grid.Column="1" Margin="0,20,20,20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Text="HISTORIAL DE COMPETENCIAS" 
+                       Foreground="White" FontWeight="Bold" FontSize="18" Margin="0,0,0,10"/>
+
+            <DataGrid x:Name="dgCompetenciasStaff" Grid.Row="1"
+                      AutoGenerateColumns="False" IsReadOnly="True"
+                      Background="White" HeadersVisibility="Column">
+
+                <DataGrid.Resources>
+                    <Style TargetType="DataGridColumnHeader">
+                        <Setter Property="Background" Value="#002244"/>
+                        <Setter Property="Foreground" Value="White"/>
+                        <Setter Property="Padding" Value="10,5"/>
+                    </Style>
+                </DataGrid.Resources>
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Codigo" Binding="{Binding Codigo}" Width="Auto"/>
+                    <DataGridTextColumn Header="Fecha" Binding="{Binding Fecha}" Width="Auto"/>
+                    <DataGridTextColumn Header="Evento" Binding="{Binding Nombre}" Width="*"/>
+                    <DataGridTextColumn Header="Tipo" Binding="{Binding Sede}" Width="*"/>
+                    <DataGridTextColumn Header="Estado" Binding="{Binding Estado}" Width="Auto" FontWeight="Bold"/>
+                    <DataGridTemplateColumn Header="Modificar" Width="Auto">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Button Content="Modificar" 
+                        Name="btnModificar"
+                        Click="btnModificar_Click" 
+                        Background="#FFB81C" 
+                        Foreground="#002244" 
+                        FontWeight="Bold"
+                        Margin="5" 
+                        Padding="10,2"/>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                    <DataGridTextColumn Header="Estado" Binding="{Binding Estado}" Width="Auto" FontWeight="Bold"/>
+
+                    <DataGridTemplateColumn Header="Calificar" Width="Auto">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                   <Button Content="Notas" 
+                    Name="btnCalificar"
+                    Click="btnCalificar_Click" 
+                    Background="#4CAF50" 
+                    Foreground="White" 
+                    FontWeight="Bold"
+                    Margin="5" 
+                    Padding="10,2">
+                    <Button.Resources>
+                         <Style TargetType="Border">
+                            <Setter Property="CornerRadius" Value="5"/>
+                        </Style>
+                   </Button.Resources>
+                                </Button>
+                   </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                </DataGrid.Columns>
+            </DataGrid>
+
+            <Button x:Name="btnCerrarSesion" Grid.Row="2"
+                    Content="CERRAR SESIÓN" 
+                    HorizontalAlignment="Right" Width="150" Height="30" Margin="0,20,0,0"
+                    Background="Transparent" Foreground="White" BorderBrush="White"
+                    Click="btnCerrarSesion_Click"/>
+        </Grid>
+    </Grid>
+</Window>

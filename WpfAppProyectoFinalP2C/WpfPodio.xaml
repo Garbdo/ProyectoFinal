@@ -1,0 +1,40 @@
+﻿<Window x:Class="WpfAppProyectoFinalP2C.WpfPodio"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfAppProyectoFinalP2C"
+        mc:Ignorable="d"
+     Title="Podio" Height="450" Width="400" Background="#002244">
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Margin="0,0,0,10">
+            <Label Content="Seleccione Categoría:" Foreground="White"/>
+            <ComboBox x:Name="cmbCompetencia" SelectedIndex="0" 
+                      SelectionChanged="CmbCompetencia_SelectionChanged">
+                <ComboBoxItem Content="Institucional"/>
+                <ComboBoxItem Content="Nacional"/>
+                <ComboBoxItem Content="Internacional"/>
+            </ComboBox>
+        </StackPanel>
+
+        <ListView x:Name="dgListaPodio" Grid.Row="1" Margin="0,0,0,10"
+                  Background="#003244" Foreground="White">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Pos." DisplayMemberBinding="{Binding Posicion}" Width="50"/>
+                    <GridViewColumn Header="Equipo" DisplayMemberBinding="{Binding Nombre}" Width="200"/>
+                    <GridViewColumn Header="Nota" DisplayMemberBinding="{Binding NotaMostrada}" Width="80"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+
+        <Button Content="Volver" Grid.Row="2" Height="40" Click="Button_Click"/>
+    </Grid>
+</Window>
