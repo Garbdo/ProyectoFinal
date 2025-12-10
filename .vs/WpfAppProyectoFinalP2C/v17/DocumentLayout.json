@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\wpfappproyectofinalp2c\\wpfpodio.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|solutionrelative:wpfappproyectofinalp2c\\wpfpodio.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|c:\\users\\garb\\source\\repos\\wpfappproyectofinalp2c\\wpfappproyectofinalp2c\\wpfpodio.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|solutionrelative:wpfappproyectofinalp2c\\wpfpodio.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\wpfappproyectofinalp2c\\equipopodio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|solutionrelative:wpfappproyectofinalp2c\\equipopodio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\wpfappproyectofinalp2c\\registrarparticipante.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|solutionrelative:wpfappproyectofinalp2c\\registrarparticipante.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\wpfappproyectofinalp2c\\wpfpodio.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|solutionrelative:wpfappproyectofinalp2c\\wpfpodio.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\wpfappproyectofinalp2c\\equipopodio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|solutionrelative:wpfappproyectofinalp2c\\equipopodio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\wpfappproyectofinalp2c\\wpfcalificarequipos.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -25,10 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\wpfappproyectofinalp2c\\equipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|solutionrelative:wpfappproyectofinalp2c\\equipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\wpfappproyectofinalp2c\\registrarparticipante.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|solutionrelative:wpfappproyectofinalp2c\\registrarparticipante.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EEB5A43D-ED53-499D-A65A-66587F8AF6D3}|WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C.csproj|C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\wpfappproyectofinalp2c\\registrarparticipante.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -126,7 +126,8 @@
               "RelativeToolTip": "WpfAppProyectoFinalP2C\\App.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2025-11-19T18:25:52.378Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -155,19 +156,44 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "WpfPodio.xaml",
+              "DocumentMoniker": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C\\WpfPodio.xaml",
+              "RelativeDocumentMoniker": "WpfAppProyectoFinalP2C\\WpfPodio.xaml",
+              "ToolTip": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C\\WpfPodio.xaml",
+              "RelativeToolTip": "WpfAppProyectoFinalP2C\\WpfPodio.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-10T05:17:22.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "WpfPodio.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C\\WpfPodio.xaml.cs",
               "RelativeDocumentMoniker": "WpfAppProyectoFinalP2C\\WpfPodio.xaml.cs",
               "ToolTip": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C\\WpfPodio.xaml.cs",
               "RelativeToolTip": "WpfAppProyectoFinalP2C\\WpfPodio.xaml.cs",
-              "ViewState": "AgIAAIEAAAAAAAAAAAAiwJEAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAUwJEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-10T05:19:52.549Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "RegistrarParticipante.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C\\RegistrarParticipante.xaml.cs",
+              "RelativeDocumentMoniker": "WpfAppProyectoFinalP2C\\RegistrarParticipante.xaml.cs",
+              "ToolTip": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C\\RegistrarParticipante.xaml.cs",
+              "RelativeToolTip": "WpfAppProyectoFinalP2C\\RegistrarParticipante.xaml.cs",
+              "ViewState": "AgIAAEcBAAAAAAAAAAAuwF8BAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T01:29:51.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "EquipoPodio.cs",
               "DocumentMoniker": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C\\EquipoPodio.cs",
               "RelativeDocumentMoniker": "WpfAppProyectoFinalP2C\\EquipoPodio.cs",
@@ -179,18 +205,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "WpfPodio.xaml",
-              "DocumentMoniker": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C\\WpfPodio.xaml",
-              "RelativeDocumentMoniker": "WpfAppProyectoFinalP2C\\WpfPodio.xaml",
-              "ToolTip": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C\\WpfPodio.xaml",
-              "RelativeToolTip": "WpfAppProyectoFinalP2C\\WpfPodio.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-12-10T05:17:22.211Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "WpfCalificarEquipos.xaml",
               "DocumentMoniker": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C\\WpfCalificarEquipos.xaml",
               "RelativeDocumentMoniker": "WpfAppProyectoFinalP2C\\WpfCalificarEquipos.xaml",
@@ -201,7 +216,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Equipo.cs",
               "DocumentMoniker": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C\\Equipo.cs",
               "RelativeDocumentMoniker": "WpfAppProyectoFinalP2C\\Equipo.cs",
@@ -236,19 +251,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "RegistrarParticipante.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C\\RegistrarParticipante.xaml.cs",
-              "RelativeDocumentMoniker": "WpfAppProyectoFinalP2C\\RegistrarParticipante.xaml.cs",
-              "ToolTip": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C\\RegistrarParticipante.xaml.cs",
-              "RelativeToolTip": "WpfAppProyectoFinalP2C\\RegistrarParticipante.xaml.cs",
-              "ViewState": "AgIAAEcBAAAAAAAAAAAuwF8BAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-21T01:29:51.624Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "WpfBienvenido.xaml.cs",
               "DocumentMoniker": "C:\\Users\\Garb\\source\\repos\\WpfAppProyectoFinalP2C\\WpfAppProyectoFinalP2C\\WpfBienvenido.xaml.cs",
               "RelativeDocumentMoniker": "WpfAppProyectoFinalP2C\\WpfBienvenido.xaml.cs",
